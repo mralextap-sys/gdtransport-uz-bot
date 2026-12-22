@@ -227,6 +227,7 @@ async function tg(env, method, body) {
 
 function getTag(xml, tag) {
   const match = xml.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, "i"));
+  return match ? decode(match[1].trim()) : "";
 }
 
 function clean(value) {
