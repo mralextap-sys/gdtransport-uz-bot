@@ -1,5 +1,5 @@
 name = "gd-transport-ai"
-main = "worker.js"
+main = "Worker.js"
 compatibility_date = "2026-12-22"
 
 [[d1_databases]]
