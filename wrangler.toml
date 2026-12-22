@@ -1,0 +1,8 @@
+name = "gd-transport-ai"
+main = "worker.js"
+compatibility_date = "2026-12-22"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gd-transport-ai-db"
+database_id = "a6f5186b-548c-44eb-9b72-4b571c8d8f2f"
